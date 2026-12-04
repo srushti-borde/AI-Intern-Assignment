@@ -1,0 +1,26 @@
+project:
+  name: AI-Powered Automated Dataset Curation, Vision Training & RAG Auditor
+  seed: 42
+  query: industrial robotic arm
+paths:
+  images: data/images
+  annotations: data/annotations/instances_default.json
+  outputs: outputs
+  logs: logs
+collection:
+  target_images: 150
+  page_limit: 20
+annotation:
+  model_id: IDEA-Research/grounding-dino-tiny
+  box_threshold: 0.30
+  text_threshold: 0.25
+preprocessing:
+  image_size: 128
+  augment: true
+training:
+  epochs: 20
+  batch_size: 16
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  patience: 5
+  num_workers: 0
