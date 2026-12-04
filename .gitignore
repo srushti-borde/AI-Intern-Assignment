@@ -1,8 +1,5 @@
 .venv/
+.venv312/
 __pycache__/
-*.py[cod]
-.env
-outputs/*.pt
-outputs/tensorboard/
-data/images/*
-!data/images/.gitkeep
+*.pyc
+.pytest_cache/

@@ -1,0 +1,1620 @@
+{
+  "info": {
+    "description": "Grounding DINO zero-shot annotations",
+    "version": "1.0"
+  },
+  "licenses": [],
+  "images": [
+    {
+      "id": 1,
+      "file_name": "commons_File_1981-1984_Puma_GTI_Coup_C3_A9_jpg_0013.jpg",
+      "width": 1280,
+      "height": 608
+    },
+    {
+      "id": 2,
+      "file_name": "commons_File_2024_Ford_Puma_Rally_1_Fourmaux_jpg_0007.jpg",
+      "width": 1280,
+      "height": 715
+    },
+    {
+      "id": 3,
+      "file_name": "commons_File_2024_Ford_Puma_Rally_1_Munster_jpg_0042.jpg",
+      "width": 1280,
+      "height": 684
+    },
+    {
+      "id": 4,
+      "file_name": "commons_File_A_C3_A9rospatiale_SA_330_Puma_-_illustration_svg_0067.jpg",
+      "width": 1280,
+      "height": 475
+    },
+    {
+      "id": 5,
+      "file_name": "commons_File_A_telepresence_robot_made_from_scrap_jpg_0068.jpg",
+      "width": 960,
+      "height": 1440
+    },
+    {
+      "id": 6,
+      "file_name": "commons_File_ArmDim700side_png_0046.jpg",
+      "width": 919,
+      "height": 681
+    },
+    {
+      "id": 7,
+      "file_name": "commons_File_Aurora_and_Autumn_Siegel_with_robotic_tic_tac_toe_jpg_0047.jpg",
+      "width": 960,
+      "height": 1280
+    },
+    {
+      "id": 8,
+      "file_name": "commons_File_Autumn_and_John_Siegel_making_a_17ft_long_Robot_Arm_for_NASA_jpg_0009.jpg",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": 9,
+      "file_name": "commons_File_Autumn_Siegel_testing_responses_of_robotic_spider_png_0024.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": 10,
+      "file_name": "commons_File_Autumn_Siegel_with_small_5_finger_robot_arm_jpg_0041.jpg",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": 11,
+      "file_name": "commons_File_Bio-inspired_7ft_robotic_spider_jpg_0016.jpg",
+      "width": 960,
+      "height": 1440
+    },
+    {
+      "id": 12,
+      "file_name": "commons_File_Bra_C3_A7o_rob_C3_B3tico_colaborativo_Universal_Robots_UR3_no_Lab_0029.jpg",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "id": 13,
+      "file_name": "commons_File_Chemical_Genomics_Robot_jpg_0025.jpg",
+      "width": 1280,
+      "height": 850
+    },
+    {
+      "id": 14,
+      "file_name": "commons_File_Computer_Integrated_Manufacturing_Systems_CMS_Unimate_Pumo_500__2_0079.jpg",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "id": 15,
+      "file_name": "commons_File_Computer_Integrated_Manufacturing_Systems_CMS_Unimate_Pumo_500__2_0092.jpg",
+      "width": 1280,
+      "height": 998
+    },
+    {
+      "id": 16,
+      "file_name": "commons_File_Daniel_Sou_C4_8Dek_U21_Czech_Republic_vs_Greece_10-10-2019_jpg_0060.jpg",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "id": 17,
+      "file_name": "commons_File_Elsendorf_Puma_Outlet_Luftbild-20220815-RM-153722_jpg_0099.jpg",
+      "width": 1280,
+      "height": 1028
+    },
+    {
+      "id": 18,
+      "file_name": "commons_File_Family_designed_7ft_robotic_spider_jpg_0077.jpg",
+      "width": 1280,
+      "height": 837
+    },
+    {
+      "id": 19,
+      "file_name": "commons_File_Ford_Puma__2019__IMG_9475_jpg_0048.jpg",
+      "width": 1280,
+      "height": 713
+    },
+    {
+      "id": 20,
+      "file_name": "commons_File_Ford_Puma__2024__IMG_9869_jpg_0096.jpg",
+      "width": 1280,
+      "height": 788
+    },
+    {
+      "id": 21,
+      "file_name": "commons_File_Ford_Puma__2024__IMG_9871_jpg_0028.jpg",
+      "width": 1280,
+      "height": 811
+    },
+    {
+      "id": 22,
+      "file_name": "commons_File_Ford_Puma__2024__IMG_9878_jpg_0086.jpg",
+      "width": 1280,
+      "height": 852
+    },
+    {
+      "id": 23,
+      "file_name": "commons_File_Ford_Puma_Gen-E_Autofr_C3_BChling_Ulm_2025_DSC_8717_jpg_0103.jpg",
+      "width": 1280,
+      "height": 856
+    },
+    {
+      "id": 24,
+      "file_name": "commons_File_Ford_Puma_Gen-E_Autofr_C3_BChling_Ulm_2025_DSC_8720_jpg_0053.jpg",
+      "width": 1280,
+      "height": 756
+    },
+    {
+      "id": 25,
+      "file_name": "commons_File_Ford_Puma_Gen-E_Autofr_C3_BChling_Ulm_2025_DSC_8726_jpg_0081.jpg",
+      "width": 1280,
+      "height": 780
+    },
+    {
+      "id": 26,
+      "file_name": "commons_File_Ford_Puma_Gen-E_DSC_8995_jpg_0071.jpg",
+      "width": 1280,
+      "height": 855
+    },
+    {
+      "id": 27,
+      "file_name": "commons_File_Ford_Puma_Gen-E_IMG_3836_jpg_0080.jpg",
+      "width": 1280,
+      "height": 731
+    },
+    {
+      "id": 28,
+      "file_name": "commons_File_Ford_Puma_ST_1X7A0331_jpg_0056.jpg",
+      "width": 1280,
+      "height": 706
+    },
+    {
+      "id": 29,
+      "file_name": "commons_File_Ford_Puma_ST_1X7A0332_jpg_0059.jpg",
+      "width": 1280,
+      "height": 706
+    },
+    {
+      "id": 30,
+      "file_name": "commons_File_Giant_7ft_wide_robotic_spider_by_MRISAR_jpg_0093.jpg",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "id": 31,
+      "file_name": "commons_File_Hoops_Basketball_Robotic_Arm_JPG_0058.jpg",
+      "width": 960,
+      "height": 1280
+    },
+    {
+      "id": 32,
+      "file_name": "commons_File_Hoops_the_Basketball_Robot_JPG_0085.jpg",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": 33,
+      "file_name": "commons_File_IDF-Puma-by-Zachi-Evenor_jpg_0006.jpg",
+      "width": 1280,
+      "height": 625
+    },
+    {
+      "id": 34,
+      "file_name": "commons_File_Industrial_automation_setup_shows_robotic_arm_and_equipment_for_l_0065.jpg",
+      "width": 1280,
+      "height": 852
+    },
+    {
+      "id": 35,
+      "file_name": "commons_File_John_and_Victoria_Siegel_creating_a_robotic_prototype_jpg_0040.jpg",
+      "width": 1280,
+      "height": 918
+    },
+    {
+      "id": 36,
+      "file_name": "commons_File_John_Siegel_designing_a_Rail_guided_robotic_arm_prototype_jpg_0090.jpg",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": 37,
+      "file_name": "commons_File_John_Siegel_designing_a_robotic_prototype_jpg_0018.jpg",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": 38,
+      "file_name": "commons_File_John_Siegel_designing_robotic_tic_tac_toe_jpg_0070.jpg",
+      "width": 960,
+      "height": 1280
+    },
+    {
+      "id": 39,
+      "file_name": "commons_File_John_Siegel_machining_custom_parts_for_Robotic_Arm_jpg_0038.jpg",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "id": 40,
+      "file_name": "commons_File_John_Siegel_making_a_17ft_long_Robot_Arm_for_NASA_jpg_0098.jpg",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": 41,
+      "file_name": "commons_File_KUKA_industrial_robotic_arm_performing__22Maestros_and_the_Machin_0015.jpg",
+      "width": 960,
+      "height": 1280
+    },
+    {
+      "id": 42,
+      "file_name": "commons_File_KUKA_industrial_robotic_arm_performing__22Maestros_and_the_Machin_0054.jpg",
+      "width": 960,
+      "height": 1280
+    },
+    {
+      "id": 43,
+      "file_name": "commons_File_KUKA_industrial_robotic_arm_performing__22Maestros_and_the_Machin_0069.jpg",
+      "width": 960,
+      "height": 1280
+    },
+    {
+      "id": 44,
+      "file_name": "commons_File_KUKA_industrial_robotic_arm_performing__22The_Beach_22_by_Roy_Nac_0010.jpg",
+      "width": 960,
+      "height": 1280
+    },
+    {
+      "id": 45,
+      "file_name": "commons_File_KUKA_industrial_robotic_arm_performing__22The_Beach_22_by_Roy_Nac_0020.jpg",
+      "width": 960,
+      "height": 1280
+    },
+    {
+      "id": 46,
+      "file_name": "commons_File_KUKA_industrial_robotic_arm_performing__22The_Beach_22_by_Roy_Nac_0030.jpg",
+      "width": 960,
+      "height": 1280
+    },
+    {
+      "id": 47,
+      "file_name": "commons_File_KUKA_industrial_robotic_arm_performing__22The_Beach_22_by_Roy_Nac_0031.jpg",
+      "width": 960,
+      "height": 1280
+    },
+    {
+      "id": 48,
+      "file_name": "commons_File_KUKA_industrial_robotic_arm_performing__22The_Beach_22_by_Roy_Nac_0033.jpg",
+      "width": 960,
+      "height": 1280
+    },
+    {
+      "id": 49,
+      "file_name": "commons_File_KUKA_industrial_robotic_arm_performing__22The_Beach_22_by_Roy_Nac_0036.jpg",
+      "width": 960,
+      "height": 1280
+    },
+    {
+      "id": 50,
+      "file_name": "commons_File_KUKA_industrial_robotic_arm_performing__22The_Beach_22_by_Roy_Nac_0037.jpg",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": 51,
+      "file_name": "commons_File_KUKA_industrial_robotic_arm_performing__22The_Beach_22_by_Roy_Nac_0043.jpg",
+      "width": 960,
+      "height": 1280
+    },
+    {
+      "id": 52,
+      "file_name": "commons_File_KUKA_industrial_robotic_arm_performing__22The_Beach_22_by_Roy_Nac_0044.jpg",
+      "width": 960,
+      "height": 1280
+    },
+    {
+      "id": 53,
+      "file_name": "commons_File_KUKA_industrial_robotic_arm_performing__22The_Beach_22_by_Roy_Nac_0050.jpg",
+      "width": 960,
+      "height": 1280
+    },
+    {
+      "id": 54,
+      "file_name": "commons_File_KUKA_industrial_robotic_arm_performing__22The_Beach_22_by_Roy_Nac_0055.jpg",
+      "width": 960,
+      "height": 1280
+    },
+    {
+      "id": 55,
+      "file_name": "commons_File_KUKA_industrial_robotic_arm_performing__22The_Beach_22_by_Roy_Nac_0061.jpg",
+      "width": 960,
+      "height": 1280
+    },
+    {
+      "id": 56,
+      "file_name": "commons_File_KUKA_industrial_robotic_arm_performing__22The_Beach_22_by_Roy_Nac_0064.jpg",
+      "width": 960,
+      "height": 1280
+    },
+    {
+      "id": 57,
+      "file_name": "commons_File_KUKA_industrial_robotic_arm_performing__22The_Beach_22_by_Roy_Nac_0072.jpg",
+      "width": 960,
+      "height": 1280
+    },
+    {
+      "id": 58,
+      "file_name": "commons_File_KUKA_industrial_robotic_arm_performing__22The_Beach_22_by_Roy_Nac_0104.jpg",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": 59,
+      "file_name": "commons_File_Moroccan_Eurocopter_Puma_jpg_0035.jpg",
+      "width": 1023,
+      "height": 768
+    },
+    {
+      "id": 60,
+      "file_name": "commons_File_MRISAR_hand_crafted_three_finger_robotic_arm-1_jpg_0051.jpg",
+      "width": 1280,
+      "height": 874
+    },
+    {
+      "id": 61,
+      "file_name": "commons_File_MRISAR_hand_crafted_three_finger_robotic_arm-2_jpg_0084.jpg",
+      "width": 1280,
+      "height": 901
+    },
+    {
+      "id": 62,
+      "file_name": "commons_File_MRISAR_Team_with_the_ISS_Space_Station_17ft_long_Robot_Arm_they_m_0088.jpg",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": 63,
+      "file_name": "commons_File_Puma_-_4256288545_jpg_0062.jpg",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "id": 64,
+      "file_name": "commons_File_Puma_-_49044464307_jpg_0034.jpg",
+      "width": 960,
+      "height": 1440
+    },
+    {
+      "id": 65,
+      "file_name": "commons_File_Puma__Puma_concolor__-_20191228_jpg_0082.jpg",
+      "width": 1280,
+      "height": 848
+    },
+    {
+      "id": 66,
+      "file_name": "commons_File_Puma__Puma_concolor___21648085853_jpg_0083.jpg",
+      "width": 1280,
+      "height": 845
+    },
+    {
+      "id": 67,
+      "file_name": "commons_File_Puma__Puma_concolor___22082108109_jpg_0087.jpg",
+      "width": 1280,
+      "height": 843
+    },
+    {
+      "id": 68,
+      "file_name": "commons_File_Puma__Puma_concolor_concolor__female_and_Torres_del_Paine_NP_jpg_0022.jpg",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "id": 69,
+      "file_name": "commons_File_Puma__Puma_concolor_concolor__female_hunting_Leona_Amarga_jpg_0011.jpg",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "id": 70,
+      "file_name": "commons_File_Puma__Puma_concolor_concolor__female_Leona_Amarga_2_jpg_0063.jpg",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "id": 71,
+      "file_name": "commons_File_Puma__Puma_concolor_concolor__female_Leona_Amarga_3_jpg_0095.jpg",
+      "width": 1280,
+      "height": 858
+    },
+    {
+      "id": 72,
+      "file_name": "commons_File_Puma__Puma_concolor_concolor__female_Leona_Amarga_4_jpg_0078.jpg",
+      "width": 1280,
+      "height": 854
+    },
+    {
+      "id": 73,
+      "file_name": "commons_File_Puma__Puma_concolor_concolor__female_Leona_Amarga_5_jpg_0105.jpg",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "id": 74,
+      "file_name": "commons_File_Puma__Puma_concolor_concolor__female_Leona_Amarga_6_jpg_0052.jpg",
+      "width": 1280,
+      "height": 1280
+    },
+    {
+      "id": 75,
+      "file_name": "commons_File_Puma__Puma_concolor_concolor__female_Leona_Amarga_7_jpg_0102.jpg",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "id": 76,
+      "file_name": "commons_File_Puma__Puma_concolor_concolor__female_Leona_Amarga_jpg_0001.jpg",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "id": 77,
+      "file_name": "commons_File_Puma_concolor_A74348520250105_jpg_0004.jpg",
+      "width": 1280,
+      "height": 741
+    },
+    {
+      "id": 78,
+      "file_name": "commons_File_Puma_concolor_coryi_jpg_0066.jpg",
+      "width": 1280,
+      "height": 1024
+    },
+    {
+      "id": 79,
+      "file_name": "commons_File_Puma_concolor_puma_1_JPG_0076.jpg",
+      "width": 1280,
+      "height": 1513
+    },
+    {
+      "id": 80,
+      "file_name": "commons_File_Puma_concolor_puma_2_JPG_0049.jpg",
+      "width": 1280,
+      "height": 994
+    },
+    {
+      "id": 81,
+      "file_name": "commons_File_Puma_concolor_puma_3_JPG_0023.jpg",
+      "width": 1280,
+      "height": 1172
+    },
+    {
+      "id": 82,
+      "file_name": "commons_File_Puma_concolor_puma_4_JPG_0091.jpg",
+      "width": 1280,
+      "height": 791
+    },
+    {
+      "id": 83,
+      "file_name": "commons_File_Puma_concolor_puma_5_JPG_0101.jpg",
+      "width": 960,
+      "height": 1221
+    },
+    {
+      "id": 84,
+      "file_name": "commons_File_Puma_concolor_stanleyana_-_Texas_Park_-_Lanzarote_-PC06_jpg_0075.jpg",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "id": 85,
+      "file_name": "commons_File_Puma_concolor_stanleyana_-_Texas_Park_-_Lanzarote_-PC08_jpg_0045.jpg",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "id": 86,
+      "file_name": "commons_File_Puma_GTC_1983__7_jpg_0014.jpg",
+      "width": 1100,
+      "height": 485
+    },
+    {
+      "id": 87,
+      "file_name": "commons_File_Puma_GTC_1983__right_front_jpg_0000.jpg",
+      "width": 1065,
+      "height": 505
+    },
+    {
+      "id": 88,
+      "file_name": "commons_File_Puma_no__178_jpg_0017.jpg",
+      "width": 1280,
+      "height": 834
+    },
+    {
+      "id": 89,
+      "file_name": "commons_File_Puma_Robotic_Arm_-_GPN-2000-001817_jpg_0094.jpg",
+      "width": 960,
+      "height": 1221
+    },
+    {
+      "id": 90,
+      "file_name": "commons_File_Puma_Sleeping_jpg_0019.jpg",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": 91,
+      "file_name": "commons_File_Robot_arm_handles_an_assay_plate_jpg_0002.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": 92,
+      "file_name": "commons_File_Robotic_Arm_Polishing_Guitars_at_Martin_Guitar_Factory_jpg_0008.jpg",
+      "width": 960,
+      "height": 1440
+    },
+    {
+      "id": 93,
+      "file_name": "commons_File_SCARA_manipulator_representation_svg_0089.jpg",
+      "width": 1280,
+      "height": 782
+    },
+    {
+      "id": 94,
+      "file_name": "commons_File_SCARA_mit_Stocker_jpg_0027.jpg",
+      "width": 1280,
+      "height": 877
+    },
+    {
+      "id": 95,
+      "file_name": "commons_File_SCARA_robot_patent_US4341502_png_0012.jpg",
+      "width": 484,
+      "height": 450
+    },
+    {
+      "id": 96,
+      "file_name": "commons_File_Scara_Robot_with_BNS_jpg_0032.jpg",
+      "width": 567,
+      "height": 522
+    },
+    {
+      "id": 97,
+      "file_name": "commons_File_Sch_C3_BCtzenpanzer_Puma__Kampfraum_jpg_0039.jpg",
+      "width": 1280,
+      "height": 936
+    },
+    {
+      "id": 98,
+      "file_name": "commons_File_Sch_C3_BCtzenpanzer_Puma_jpg_0097.jpg",
+      "width": 1280,
+      "height": 619
+    },
+    {
+      "id": 99,
+      "file_name": "commons_File_Scheinman_MIT_Arm_agr_jpg_0073.jpg",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": 100,
+      "file_name": "commons_File_Super_Puma_B-HRL_jpg_0005.jpg",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": 101,
+      "file_name": "commons_File_TOSY_Arm_Robot_JPG_0021.jpg",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "id": 102,
+      "file_name": "commons_File_Tour4_Spoetzl_Brewery_Shiner_Texas_2024_jpg_0100.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": 103,
+      "file_name": "commons_File_Unimate_500_PUMA_Deutsches_Museum_jpg_0074.jpg",
+      "width": 1280,
+      "height": 1484
+    },
+    {
+      "id": 104,
+      "file_name": "commons_File_UNIMATE_PUMA_200_Robot_Arm__6202074072_jpg_0003.jpg",
+      "width": 960,
+      "height": 1280
+    },
+    {
+      "id": 105,
+      "file_name": "commons_File_UR16e_robot_arm_png_0057.jpg",
+      "width": 1280,
+      "height": 1036
+    },
+    {
+      "id": 106,
+      "file_name": "commons_File_Victor_Scheinman_at_MIT_Museum_agr_jpg_0026.jpg",
+      "width": 960,
+      "height": 1281
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "image_id": 1,
+      "category_id": 1,
+      "bbox": [
+        19.0,
+        76.0,
+        1238.0,
+        479.0
+      ],
+      "area": 593002.0,
+      "iscrowd": 0,
+      "score": 0.4402
+    },
+    {
+      "id": 2,
+      "image_id": 2,
+      "category_id": 1,
+      "bbox": [
+        122.0,
+        150.0,
+        1087.0,
+        473.0
+      ],
+      "area": 514151.0,
+      "iscrowd": 0,
+      "score": 0.4316
+    },
+    {
+      "id": 3,
+      "image_id": 3,
+      "category_id": 1,
+      "bbox": [
+        124.0,
+        124.0,
+        1079.0,
+        477.0
+      ],
+      "area": 514683.0,
+      "iscrowd": 0,
+      "score": 0.4314
+    },
+    {
+      "id": 4,
+      "image_id": 4,
+      "category_id": 1,
+      "bbox": [
+        188.0,
+        128.0,
+        1040.0,
+        257.0
+      ],
+      "area": 267280.0,
+      "iscrowd": 0,
+      "score": 0.3046
+    },
+    {
+      "id": 5,
+      "image_id": 14,
+      "category_id": 1,
+      "bbox": [
+        498.0,
+        341.0,
+        369.0,
+        247.0
+      ],
+      "area": 91143.0,
+      "iscrowd": 0,
+      "score": 0.314
+    },
+    {
+      "id": 6,
+      "image_id": 16,
+      "category_id": 1,
+      "bbox": [
+        439.0,
+        72.0,
+        153.0,
+        157.0
+      ],
+      "area": 24021.0,
+      "iscrowd": 0,
+      "score": 0.353
+    },
+    {
+      "id": 7,
+      "image_id": 19,
+      "category_id": 1,
+      "bbox": [
+        37.0,
+        72.0,
+        1200.0,
+        607.0
+      ],
+      "area": 728400.0,
+      "iscrowd": 0,
+      "score": 0.3833
+    },
+    {
+      "id": 8,
+      "image_id": 20,
+      "category_id": 1,
+      "bbox": [
+        45.0,
+        63.0,
+        1188.0,
+        680.0
+      ],
+      "area": 807840.0,
+      "iscrowd": 0,
+      "score": 0.3751
+    },
+    {
+      "id": 9,
+      "image_id": 21,
+      "category_id": 1,
+      "bbox": [
+        50.0,
+        60.0,
+        1176.0,
+        720.0
+      ],
+      "area": 846720.0,
+      "iscrowd": 0,
+      "score": 0.3926
+    },
+    {
+      "id": 10,
+      "image_id": 22,
+      "category_id": 1,
+      "bbox": [
+        42.0,
+        83.0,
+        1195.0,
+        725.0
+      ],
+      "area": 866375.0,
+      "iscrowd": 0,
+      "score": 0.4181
+    },
+    {
+      "id": 11,
+      "image_id": 23,
+      "category_id": 1,
+      "bbox": [
+        50.0,
+        132.0,
+        1185.0,
+        632.0
+      ],
+      "area": 748920.0,
+      "iscrowd": 0,
+      "score": 0.3924
+    },
+    {
+      "id": 12,
+      "image_id": 24,
+      "category_id": 1,
+      "bbox": [
+        38.0,
+        70.0,
+        1204.0,
+        651.0
+      ],
+      "area": 783804.0,
+      "iscrowd": 0,
+      "score": 0.4282
+    },
+    {
+      "id": 13,
+      "image_id": 25,
+      "category_id": 1,
+      "bbox": [
+        23.0,
+        61.0,
+        1230.0,
+        680.0
+      ],
+      "area": 836400.0,
+      "iscrowd": 0,
+      "score": 0.4275
+    },
+    {
+      "id": 14,
+      "image_id": 26,
+      "category_id": 1,
+      "bbox": [
+        38.0,
+        72.0,
+        1202.0,
+        743.0
+      ],
+      "area": 893086.0,
+      "iscrowd": 0,
+      "score": 0.4001
+    },
+    {
+      "id": 15,
+      "image_id": 27,
+      "category_id": 1,
+      "bbox": [
+        27.0,
+        56.0,
+        1223.0,
+        644.0
+      ],
+      "area": 787612.0,
+      "iscrowd": 0,
+      "score": 0.4021
+    },
+    {
+      "id": 16,
+      "image_id": 28,
+      "category_id": 1,
+      "bbox": [
+        43.0,
+        75.0,
+        1190.0,
+        589.0
+      ],
+      "area": 700910.0,
+      "iscrowd": 0,
+      "score": 0.4037
+    },
+    {
+      "id": 17,
+      "image_id": 29,
+      "category_id": 1,
+      "bbox": [
+        54.0,
+        66.0,
+        1172.0,
+        594.0
+      ],
+      "area": 696168.0,
+      "iscrowd": 0,
+      "score": 0.4186
+    },
+    {
+      "id": 18,
+      "image_id": 33,
+      "category_id": 1,
+      "bbox": [
+        165.0,
+        86.0,
+        880.0,
+        441.0
+      ],
+      "area": 388080.0,
+      "iscrowd": 0,
+      "score": 0.4222
+    },
+    {
+      "id": 19,
+      "image_id": 43,
+      "category_id": 1,
+      "bbox": [
+        2.0,
+        165.0,
+        950.0,
+        962.0
+      ],
+      "area": 913900.0,
+      "iscrowd": 0,
+      "score": 0.3065
+    },
+    {
+      "id": 20,
+      "image_id": 44,
+      "category_id": 1,
+      "bbox": [
+        106.0,
+        234.0,
+        660.0,
+        816.0
+      ],
+      "area": 538560.0,
+      "iscrowd": 0,
+      "score": 0.4392
+    },
+    {
+      "id": 21,
+      "image_id": 45,
+      "category_id": 1,
+      "bbox": [
+        205.0,
+        189.0,
+        638.0,
+        751.0
+      ],
+      "area": 479138.0,
+      "iscrowd": 0,
+      "score": 0.4267
+    },
+    {
+      "id": 22,
+      "image_id": 46,
+      "category_id": 1,
+      "bbox": [
+        53.0,
+        64.0,
+        670.0,
+        775.0
+      ],
+      "area": 519250.0,
+      "iscrowd": 0,
+      "score": 0.3938
+    },
+    {
+      "id": 23,
+      "image_id": 47,
+      "category_id": 1,
+      "bbox": [
+        210.0,
+        140.0,
+        465.0,
+        995.0
+      ],
+      "area": 462675.0,
+      "iscrowd": 0,
+      "score": 0.4518
+    },
+    {
+      "id": 24,
+      "image_id": 48,
+      "category_id": 1,
+      "bbox": [
+        202.0,
+        233.0,
+        565.0,
+        663.0
+      ],
+      "area": 374595.0,
+      "iscrowd": 0,
+      "score": 0.4229
+    },
+    {
+      "id": 25,
+      "image_id": 49,
+      "category_id": 1,
+      "bbox": [
+        213.0,
+        182.0,
+        554.0,
+        888.0
+      ],
+      "area": 491952.0,
+      "iscrowd": 0,
+      "score": 0.3738
+    },
+    {
+      "id": 26,
+      "image_id": 50,
+      "category_id": 1,
+      "bbox": [
+        59.0,
+        375.0,
+        1116.0,
+        304.0
+      ],
+      "area": 339264.0,
+      "iscrowd": 0,
+      "score": 0.4099
+    },
+    {
+      "id": 27,
+      "image_id": 51,
+      "category_id": 1,
+      "bbox": [
+        218.0,
+        67.0,
+        494.0,
+        1124.0
+      ],
+      "area": 555256.0,
+      "iscrowd": 0,
+      "score": 0.3217
+    },
+    {
+      "id": 28,
+      "image_id": 52,
+      "category_id": 1,
+      "bbox": [
+        76.0,
+        166.0,
+        639.0,
+        777.0
+      ],
+      "area": 496503.0,
+      "iscrowd": 0,
+      "score": 0.4199
+    },
+    {
+      "id": 29,
+      "image_id": 54,
+      "category_id": 1,
+      "bbox": [
+        200.0,
+        243.0,
+        504.0,
+        672.0
+      ],
+      "area": 338688.0,
+      "iscrowd": 0,
+      "score": 0.4199
+    },
+    {
+      "id": 30,
+      "image_id": 55,
+      "category_id": 1,
+      "bbox": [
+        177.0,
+        126.0,
+        688.0,
+        686.0
+      ],
+      "area": 471968.0,
+      "iscrowd": 0,
+      "score": 0.4183
+    },
+    {
+      "id": 31,
+      "image_id": 56,
+      "category_id": 1,
+      "bbox": [
+        88.0,
+        49.0,
+        349.0,
+        745.0
+      ],
+      "area": 260005.0,
+      "iscrowd": 0,
+      "score": 0.3549
+    },
+    {
+      "id": 32,
+      "image_id": 57,
+      "category_id": 1,
+      "bbox": [
+        280.0,
+        295.0,
+        487.0,
+        582.0
+      ],
+      "area": 283434.0,
+      "iscrowd": 0,
+      "score": 0.3723
+    },
+    {
+      "id": 33,
+      "image_id": 58,
+      "category_id": 1,
+      "bbox": [
+        111.0,
+        57.0,
+        1024.0,
+        758.0
+      ],
+      "area": 776192.0,
+      "iscrowd": 0,
+      "score": 0.4168
+    },
+    {
+      "id": 34,
+      "image_id": 59,
+      "category_id": 1,
+      "bbox": [
+        2.0,
+        172.0,
+        1019.0,
+        520.0
+      ],
+      "area": 529880.0,
+      "iscrowd": 0,
+      "score": 0.4211
+    },
+    {
+      "id": 35,
+      "image_id": 63,
+      "category_id": 1,
+      "bbox": [
+        3.0,
+        0.0,
+        1271.0,
+        806.0
+      ],
+      "area": 1024426.0,
+      "iscrowd": 0,
+      "score": 0.3197
+    },
+    {
+      "id": 36,
+      "image_id": 64,
+      "category_id": 1,
+      "bbox": [
+        24.0,
+        45.0,
+        933.0,
+        1373.0
+      ],
+      "area": 1281009.0,
+      "iscrowd": 0,
+      "score": 0.4611
+    },
+    {
+      "id": 37,
+      "image_id": 65,
+      "category_id": 1,
+      "bbox": [
+        191.0,
+        45.0,
+        1085.0,
+        800.0
+      ],
+      "area": 868000.0,
+      "iscrowd": 0,
+      "score": 0.4432
+    },
+    {
+      "id": 38,
+      "image_id": 66,
+      "category_id": 1,
+      "bbox": [
+        1.0,
+        128.0,
+        677.0,
+        714.0
+      ],
+      "area": 483378.0,
+      "iscrowd": 0,
+      "score": 0.3963
+    },
+    {
+      "id": 39,
+      "image_id": 67,
+      "category_id": 1,
+      "bbox": [
+        430.0,
+        0.0,
+        498.0,
+        814.0
+      ],
+      "area": 405372.0,
+      "iscrowd": 0,
+      "score": 0.3971
+    },
+    {
+      "id": 40,
+      "image_id": 69,
+      "category_id": 1,
+      "bbox": [
+        211.0,
+        324.0,
+        976.0,
+        349.0
+      ],
+      "area": 340624.0,
+      "iscrowd": 0,
+      "score": 0.4564
+    },
+    {
+      "id": 41,
+      "image_id": 70,
+      "category_id": 1,
+      "bbox": [
+        117.0,
+        425.0,
+        481.0,
+        324.0
+      ],
+      "area": 155844.0,
+      "iscrowd": 0,
+      "score": 0.3199
+    },
+    {
+      "id": 42,
+      "image_id": 71,
+      "category_id": 1,
+      "bbox": [
+        102.0,
+        241.0,
+        897.0,
+        471.0
+      ],
+      "area": 422487.0,
+      "iscrowd": 0,
+      "score": 0.438
+    },
+    {
+      "id": 43,
+      "image_id": 72,
+      "category_id": 1,
+      "bbox": [
+        307.0,
+        167.0,
+        393.0,
+        600.0
+      ],
+      "area": 235800.0,
+      "iscrowd": 0,
+      "score": 0.3827
+    },
+    {
+      "id": 44,
+      "image_id": 73,
+      "category_id": 1,
+      "bbox": [
+        545.0,
+        130.0,
+        412.0,
+        651.0
+      ],
+      "area": 268212.0,
+      "iscrowd": 0,
+      "score": 0.381
+    },
+    {
+      "id": 45,
+      "image_id": 74,
+      "category_id": 1,
+      "bbox": [
+        3.0,
+        0.0,
+        846.0,
+        1278.0
+      ],
+      "area": 1081188.0,
+      "iscrowd": 0,
+      "score": 0.4297
+    },
+    {
+      "id": 46,
+      "image_id": 75,
+      "category_id": 1,
+      "bbox": [
+        562.0,
+        601.0,
+        351.0,
+        176.0
+      ],
+      "area": 61776.0,
+      "iscrowd": 0,
+      "score": 0.3267
+    },
+    {
+      "id": 47,
+      "image_id": 76,
+      "category_id": 1,
+      "bbox": [
+        423.0,
+        249.0,
+        715.0,
+        448.0
+      ],
+      "area": 320320.0,
+      "iscrowd": 0,
+      "score": 0.3859
+    },
+    {
+      "id": 48,
+      "image_id": 77,
+      "category_id": 1,
+      "bbox": [
+        92.0,
+        261.0,
+        486.0,
+        261.0
+      ],
+      "area": 126846.0,
+      "iscrowd": 0,
+      "score": 0.329
+    },
+    {
+      "id": 49,
+      "image_id": 77,
+      "category_id": 1,
+      "bbox": [
+        607.0,
+        317.0,
+        599.0,
+        271.0
+      ],
+      "area": 162329.0,
+      "iscrowd": 0,
+      "score": 0.3078
+    },
+    {
+      "id": 50,
+      "image_id": 78,
+      "category_id": 1,
+      "bbox": [
+        654.0,
+        396.0,
+        472.0,
+        625.0
+      ],
+      "area": 295000.0,
+      "iscrowd": 0,
+      "score": 0.3612
+    },
+    {
+      "id": 51,
+      "image_id": 79,
+      "category_id": 1,
+      "bbox": [
+        70.0,
+        58.0,
+        1188.0,
+        1280.0
+      ],
+      "area": 1520640.0,
+      "iscrowd": 0,
+      "score": 0.4567
+    },
+    {
+      "id": 52,
+      "image_id": 80,
+      "category_id": 1,
+      "bbox": [
+        45.0,
+        37.0,
+        1214.0,
+        920.0
+      ],
+      "area": 1116880.0,
+      "iscrowd": 0,
+      "score": 0.4165
+    },
+    {
+      "id": 53,
+      "image_id": 81,
+      "category_id": 1,
+      "bbox": [
+        33.0,
+        10.0,
+        1233.0,
+        1157.0
+      ],
+      "area": 1426581.0,
+      "iscrowd": 0,
+      "score": 0.412
+    },
+    {
+      "id": 54,
+      "image_id": 82,
+      "category_id": 1,
+      "bbox": [
+        51.0,
+        28.0,
+        1204.0,
+        751.0
+      ],
+      "area": 904204.0,
+      "iscrowd": 0,
+      "score": 0.312
+    },
+    {
+      "id": 55,
+      "image_id": 83,
+      "category_id": 1,
+      "bbox": [
+        134.0,
+        11.0,
+        427.0,
+        1182.0
+      ],
+      "area": 504714.0,
+      "iscrowd": 0,
+      "score": 0.4372
+    },
+    {
+      "id": 56,
+      "image_id": 84,
+      "category_id": 1,
+      "bbox": [
+        415.0,
+        143.0,
+        640.0,
+        624.0
+      ],
+      "area": 399360.0,
+      "iscrowd": 0,
+      "score": 0.4312
+    },
+    {
+      "id": 57,
+      "image_id": 85,
+      "category_id": 1,
+      "bbox": [
+        400.0,
+        156.0,
+        645.0,
+        577.0
+      ],
+      "area": 372165.0,
+      "iscrowd": 0,
+      "score": 0.4618
+    },
+    {
+      "id": 58,
+      "image_id": 86,
+      "category_id": 1,
+      "bbox": [
+        20.0,
+        55.0,
+        1062.0,
+        397.0
+      ],
+      "area": 421614.0,
+      "iscrowd": 0,
+      "score": 0.4634
+    },
+    {
+      "id": 59,
+      "image_id": 87,
+      "category_id": 1,
+      "bbox": [
+        68.0,
+        57.0,
+        984.0,
+        379.0
+      ],
+      "area": 372936.0,
+      "iscrowd": 0,
+      "score": 0.484
+    },
+    {
+      "id": 60,
+      "image_id": 88,
+      "category_id": 1,
+      "bbox": [
+        5.0,
+        0.0,
+        1271.0,
+        734.0
+      ],
+      "area": 932914.0,
+      "iscrowd": 0,
+      "score": 0.3908
+    },
+    {
+      "id": 61,
+      "image_id": 90,
+      "category_id": 1,
+      "bbox": [
+        50.0,
+        0.0,
+        1227.0,
+        796.0
+      ],
+      "area": 976692.0,
+      "iscrowd": 0,
+      "score": 0.3983
+    },
+    {
+      "id": 62,
+      "image_id": 90,
+      "category_id": 1,
+      "bbox": [
+        1.0,
+        444.0,
+        1276.0,
+        513.0
+      ],
+      "area": 654588.0,
+      "iscrowd": 0,
+      "score": 0.3728
+    },
+    {
+      "id": 63,
+      "image_id": 94,
+      "category_id": 1,
+      "bbox": [
+        2.0,
+        0.0,
+        1275.0,
+        876.0
+      ],
+      "area": 1116900.0,
+      "iscrowd": 0,
+      "score": 0.3212
+    },
+    {
+      "id": 64,
+      "image_id": 96,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        566.0,
+        521.0
+      ],
+      "area": 294886.0,
+      "iscrowd": 0,
+      "score": 0.3382
+    },
+    {
+      "id": 65,
+      "image_id": 97,
+      "category_id": 1,
+      "bbox": [
+        2.0,
+        13.0,
+        1275.0,
+        898.0
+      ],
+      "area": 1144950.0,
+      "iscrowd": 0,
+      "score": 0.3732
+    },
+    {
+      "id": 66,
+      "image_id": 98,
+      "category_id": 1,
+      "bbox": [
+        27.0,
+        44.0,
+        1224.0,
+        525.0
+      ],
+      "area": 642600.0,
+      "iscrowd": 0,
+      "score": 0.4302
+    },
+    {
+      "id": 67,
+      "image_id": 99,
+      "category_id": 1,
+      "bbox": [
+        108.0,
+        73.0,
+        1115.0,
+        639.0
+      ],
+      "area": 712485.0,
+      "iscrowd": 0,
+      "score": 0.3643
+    },
+    {
+      "id": 68,
+      "image_id": 100,
+      "category_id": 1,
+      "bbox": [
+        30.0,
+        160.0,
+        969.0,
+        437.0
+      ],
+      "area": 423453.0,
+      "iscrowd": 0,
+      "score": 0.3946
+    },
+    {
+      "id": 69,
+      "image_id": 105,
+      "category_id": 1,
+      "bbox": [
+        2.0,
+        29.0,
+        1275.0,
+        1002.0
+      ],
+      "area": 1277550.0,
+      "iscrowd": 0,
+      "score": 0.3187
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "industrial robotic arm",
+      "supercategory": "object"
+    }
+  ]
+}
